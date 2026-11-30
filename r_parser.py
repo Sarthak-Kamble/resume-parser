@@ -15,7 +15,6 @@ import re
 # Library to read PDF
 import pymupdf
 
-
 load_dotenv()
 
 groq_api_key = os.getenv("GROQ_TEST_API_KEY")
@@ -147,7 +146,6 @@ response_format = {
 }
 
 # * Reusable LLM Helper Function
-
 def run_structured_llm(sys_instruction: str, user_content: str, schema_cls):
     schema_json = json.dumps(schema_cls.model_json_schema(), indent=2)
 
